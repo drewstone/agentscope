@@ -12,6 +12,7 @@ from ._e2b import E2BWorkspace, E2BBackend
 from ._daytona import DaytonaBackend, DaytonaWorkspace
 from ._k8s import K8sBackend, K8sWorkspace
 from ._opensandbox import OpenSandboxBackend, OpenSandboxWorkspace
+from ._tangle import TangleBackend, TangleWorkspace
 from ._applecontainer import AppleContainerBackend, AppleContainerWorkspace
 from ._bubblewrap import BubblewrapBackend, BubblewrapWorkspace
 
@@ -34,6 +35,8 @@ __all__ = [
     "Offloader",
     "OpenSandboxBackend",
     "OpenSandboxWorkspace",
+    "TangleBackend",
+    "TangleWorkspace",
     "AppleContainerBackend",
     "AppleContainerWorkspace",
 ]
