@@ -10,6 +10,7 @@ from ._e2b_workspace_manager import E2BWorkspaceManager
 from ._daytona_workspace_manager import DaytonaWorkspaceManager
 from ._k8s_workspace_manager import K8sWorkspaceManager
 from ._opensandbox_workspace_manager import OpenSandboxWorkspaceManager
+from ._tangle_workspace_manager import TangleWorkspaceManager
 from ._applecontainer_workspace_manager import (
     AppleContainerWorkspaceManager,
 )
@@ -26,5 +27,6 @@ __all__ = [
     "DaytonaWorkspaceManager",
     "K8sWorkspaceManager",
     "OpenSandboxWorkspaceManager",
+    "TangleWorkspaceManager",
     "AppleContainerWorkspaceManager",
 ]
