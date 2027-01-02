@@ -46,3 +46,7 @@ LIST_PAGE_SIZE = 100
 #: Official ripgrep release used when ``rg`` is missing. Sandbox
 #: commands cannot install system packages with apt.
 RIPGREP_VERSION = "14.1.1"
+
+#: Python ``box.exec`` waits at most this many seconds. Longer or
+#: untimed commands go through ``box.process.spawn_exact``.
+EXEC_MAX_TIMEOUT_SECONDS = 600.0

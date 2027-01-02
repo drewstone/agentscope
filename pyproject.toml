@@ -108,7 +108,10 @@ workspace-e2b = ["e2b"]
 workspace-daytona = ["daytona<1"]
 workspace-k8s = ["kubernetes-asyncio"]
 workspace-opensandbox = ["opensandbox"]
-workspace-tangle = ["tangle-sandbox"]
+# 0.2.1 is the current SDK. ``exec`` waits at most 600s, filesystem
+# calls stay under ``/home/agent``, and ``CreateSandboxOptions`` has
+# no ``privilege`` field.
+workspace-tangle = ["tangle-sandbox>=0.2.1,<0.3"]
 workspace = [
     "agentscope[workspace-docker]",
     "agentscope[workspace-e2b]",

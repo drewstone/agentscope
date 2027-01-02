@@ -15,8 +15,7 @@ separate packages.
 - A Tangle API key in `TANGLE_API_KEY`, created at
   https://id.tangle.tools/app/keys
 
-The implementation uses the documented Python SDK (`tangle-sandbox`)
-and these routes:
+The implementation targets `tangle-sandbox` 0.2.1 and these routes:
 
 - `POST /v1/sandboxes`
 - `GET /v1/sandboxes`
@@ -60,3 +59,9 @@ sandbox.
   resumes it.
 - `GET /v1/sandboxes` has no documented metadata filter, so
   reattachment lists sandboxes and matches metadata locally.
+- Python `box.exec` waits at most 600 seconds. Untimed commands and
+  longer timeouts use `box.process.spawn_exact`.
+- Filesystem helpers call `fs` only under `/home/agent`. Paths such
+  as `/tmp` use shell commands.
+- `CreateSandboxOptions` in 0.2.1 has no `privilege` field, so create
+  does not send one.

@@ -134,6 +134,7 @@ class TestTangleWorkspaceLifecycle(unittest.IsolatedAsyncioTestCase):
         assert awaited is not None
         create_kwargs = awaited.kwargs
         self.assertFalse(create_kwargs["agent"])
+        self.assertNotIn("privilege", create_kwargs)
         self.assertEqual(
             create_kwargs["metadata"][METADATA_WORKSPACE_ID_KEY],
             "wid-1",

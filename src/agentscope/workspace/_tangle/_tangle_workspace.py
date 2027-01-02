@@ -285,6 +285,8 @@ class TangleWorkspace(SandboxedWorkspaceBase):
             await self._ensure_existing_ready(existing)
             return
 
+        # tangle-sandbox 0.2.1 CreateSandboxOptions has no privilege
+        # field, so create stays on the documented keys only.
         create_kwargs: dict[str, Any] = {
             "name": f"agentscope-{self.workspace_id}",
             "agent": False,
